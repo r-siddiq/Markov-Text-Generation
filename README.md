@@ -75,10 +75,6 @@ This mirrors a classic teaching pattern: simple data structures + clear APIs + r
 - Validate `endsWithPunctuation` for positive and negative cases
 
 
-## Context
-This project stems from a CST 338 assignment brief that specified the class API, data structures, and example outputs. The brief informed the structure of methods and the overall generation loop.
-
-
 ## What This Demonstrates Professionally
 - Ability to translate a written specification into a maintainable Java implementation
 - Competence with collections (`HashMap`, `ArrayList`) and file I/O
